@@ -29,7 +29,7 @@ int main() {
 
 __EOF__
 
-ls: /// example output of `ls *.epub` before execution
+ls: /// utput of `ls *.epub` before execution
 Agents of the Four Seasons - Volume 01 [Yen Press][Kobo].epub
 Agents of the Four Seasons - Volume 02 [Yen Press][Kobo].epub
 Agents of the Four Seasons - Volume 03 [Yen Press][Kobo].epub
@@ -37,7 +37,7 @@ Agents of the Four Seasons - Volume 04 [Yen Press][Kobo].epub
 Agents of the Four Seasons - Volume 05 [Yen Press][Kobo].epub
 Agents of the Four Seasons - Volume 06 [Yen Press][Stick].epub
     
-stdout: /// example output of the pipe sequence `ls *.epub | renameXeink`
+stdout: /// output of the pipe sequence `ls *.epub | renameXeink`
 Agents of the Four Seasons - Volume 01 [Yen Press][Kobo].epub -> 01 - Agents of the Four Seasons [Yen Press][Kobo].epub
 Agents of the Four Seasons - Volume 02 [Yen Press][Kobo].epub -> 02 - Agents of the Four Seasons [Yen Press][Kobo].epub
 Agents of the Four Seasons - Volume 03 [Yen Press][Kobo].epub -> 03 - Agents of the Four Seasons [Yen Press][Kobo].epub
