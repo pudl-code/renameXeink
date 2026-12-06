@@ -4,13 +4,11 @@ import std.stdio;
 import std.file;
 import std.string;
 
-int main()
-{
+int main() {
     auto volNum = "00"; /// as most light novels never reach triple digits
     auto marker = "- Volume ";
 
-    foreach (name; stdin.byLine)
-    {
+    foreach (name; stdin.byLine) {
         auto i = indexOf(name,marker);  /// find the marker
         if (i < 0)                      /// if not present continue to loop
             continue;
