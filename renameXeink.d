@@ -29,7 +29,7 @@ int main() {
 
 __EOF__
 
-ls: /// utput of `ls *.epub` before execution
+ls: /// output of `ls *.epub` before execution
 Agents of the Four Seasons - Volume 01 [Yen Press][Kobo].epub
 Agents of the Four Seasons - Volume 02 [Yen Press][Kobo].epub
 Agents of the Four Seasons - Volume 03 [Yen Press][Kobo].epub
